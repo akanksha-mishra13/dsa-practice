@@ -116,7 +116,7 @@ Problems are solved from:
 | Sliding Window | ✅ |
 | Binary Search | ✅ |
 | Linked List | ⏳ |
-| Stack | ⏳ |
+| Stack | ✅ |
 | Queue | ⏳ |
 | Trees | ⏳ |
 | BST | ⏳ |
